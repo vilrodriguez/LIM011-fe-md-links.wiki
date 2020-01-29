@@ -1,3 +1,6 @@
 ### Diferencia entre libraria y Framework :  
 1 - http://notasjs.blogspot.com/2014/09/diferencia-entre-libreria-y-framework.html
 2 - https://www.quora.com/Whats-the-difference-between-a-library-and-a-framework
+
+#### UML
+1 - https://en.wikipedia.org/wiki/Unified_Modeling_Language
