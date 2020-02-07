@@ -4,3 +4,8 @@
 
 #### UML
 1 - https://en.wikipedia.org/wiki/Unified_Modeling_Language
+
+#### Regular Expressions
+1 - https://regexr.com/  - Generator and common Pattern
+2 - https://www.w3schools.com/jsref/jsref_obj_regexp.as  - Documentation on use and meaning
+
