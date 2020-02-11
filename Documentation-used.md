@@ -9,3 +9,7 @@
 1.  https://regexr.com/  - Generator and common Pattern
 2.  https://www.w3schools.com/jsref/jsref_obj_regexp.as  - Documentation on use and meaning
 
+#### Testint Mocking with Jest for HTTP request testing
+1. https://www.npmjs.com/package/fetch-mock
+#### Javascript Promises
+1. https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise/all
