@@ -11,5 +11,7 @@
 
 #### Testint Mocking with Jest for HTTP request testing
 1. https://www.npmjs.com/package/fetch-mock
+2. http://www.wheresrhys.co.uk/fetch-mock/#usageusage-with-jest
 #### Javascript Promises
 1. https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise/all
+
