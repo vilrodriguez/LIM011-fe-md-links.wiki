@@ -14,6 +14,7 @@
 2. http://www.wheresrhys.co.uk/fetch-mock/#usageusage-with-jest
 #### Javascript Promises
 1. https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise/all
+2. https://node.readthedocs.io/en/latest/api/process/?q=process&check_keywords=yes&area=default
 
 #### Node.Js
 1. https://nodejs.dev/nodejs-file-paths
